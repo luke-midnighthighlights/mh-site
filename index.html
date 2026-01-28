@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Midnight Highlights</title>
+  <meta name="description" content="Midnight Highlights is a mobile audio app designed for calm, evening listening." />
+
+  <style>
+    :root {
+      --bg: #0D1B34;
+      --primary: #5aa6e8;
+      --text: #ececec;
+      --muted: rgba(236,236,236,0.75);
+      --card: rgba(255,255,255,0.06);
+      --border: rgba(255,255,255,0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 40px;
+      color: var(--primary);
+      letter-spacing: 0.3px;
+    }
+
+    header p {
+      margin-top: 12px;
+      font-style: italic;
+      color: var(--text);
+      font-size: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 32px;
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .accordion-item:last-child {
+      border-bottom: none;
+    }
+
+    .accordion-button {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 16px 0;
+      color: var(--primary);
+      font-size: 16px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .accordion-button span {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease;
+      color: var(--muted);
+      padding-right: 16px;
+    }
+
+    .accordion-content p {
+      margin: 0 0 16px;
+    }
+
+    .accordion-item.open .accordion-content {
+      max-height: 300px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 6px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <header>
+      <h1>Midnight Highlights</h1>
+      <p>Midnight Highlights is a mobile audio app designed for calm, evening listening.</p>
+    </header>
+
+    <section class="card">
+      <div class="accordion-item">
+        <button class="accordion-button">
+          <span>What is Midnight Highlights?</span>
+        </button>
+        <div class="accordion-content">
+          <p>
+            Midnight Highlights is a mobile audio app offering gently narrated stories that reflect on classic sports moments as well as a daily release inspired by the previous day’s games.
+          </p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button">
+          <span>How do I access Midnight Highlights?</span>
+        </button>
+        <div class="accordion-content">
+          <p>
+            Download the Midnight Highlights mobile app on your phone to listen.
+          </p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button">
+          <span>Is Midnight Highlights affiliated with any leagues or teams?</span>
+        </button>
+        <div class="accordion-content">
+          <p>
+            No. Midnight Highlights is an independent product and is not affiliated with or endorsed by any professional sports leagues, teams, or players.
+          </p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button">
+          <span>How can I contact support?</span>
+        </button>
+        <div class="accordion-content">
+          <p>
+            You can reach us at <a href="mailto:luke@midnighthighlights.com">luke@midnighthighlights.com</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        <a href="https://midnighthighlights.web.app/PrivacyPolicy.html" target="_blank" rel="noopener">Privacy Policy</a> ·
+        <a href="https://midnighthighlights.web.app/TermsofService.html" target="_blank" rel="noopener">Terms of Service</a> ·
+        <a href="https://midnighthighlights.web.app/ThirdPartyServicesandAttributions.html" target="_blank" rel="noopener">Third-Party Acknowledgements</a>
+      </p>
+      <p>Midnight Highlights LLC · United States</p>
+    </footer>
+
+  </div>
+
+  <script>
+    document.querySelectorAll('.accordion-button').forEach(button => {
+      button.addEventListener('click', () => {
+        const item = button.parentElement;
+        item.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>
